@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  /><link rel="icon" href="./logo.svg" /><title>
+    年报观察台 · 盈利预测与财务分析</title
+  ><link rel="stylesheet" href="./style.css" />
+  <body>
+    <aside>
+      <a class="logo" href="#home"
+        ><svg width="39" height="39" viewBox="0 0 40 40">
+          <circle
+            cx="20"
+            cy="20"
+            r="17"
+            stroke="#51d7bc"
+            stroke-width="3"
+            fill="none"
+          />
+          <path
+            stroke="#fff"
+            stroke-width="3.6"
+            d="M12 26V20M20 26V15M28 26V10"
+          />
+        </svg>
+        <div>年报观察台<small>ROA OBSERVATORY</small></div></a
+      >
+      <nav></nav>
+      <section class="foot">
+        <b>沪深 A 股 · 非金融</b><small>2020 — 2025　历史样本</small>
+        <div>5,208 家企业</div>
+        <div>26,628 条年度预测</div>
+      </section>
+    </aside>
+    <header>
+      <div id="search">
+        <input
+          id="q"
+          type="search"
+          placeholder="搜索公司名称或股票代码"
+          autocomplete="off"
+          aria-label="搜索公司"
+        /><kbd>/</kbd>
+        <div id="suggest"></div>
+      </div>
+      <div class="tools">
+        <select aria-label="目标财年" id="year"></select>
+        <div id="mode" class="seg"></div>
+        <button id="full" title="全屏展示" aria-label="全屏展示"></button>
+      </div>
+    </header>
+    <main>正在读取研究快照…</main>
+    <footer>
+      年报观察台　/　财务大数据分析与 AI 应用　 ·　历史研究样本，非实时投资建议
+    </footer>
+    <div id="toast" role="status"></div>
+    <script src="./app.js"></script>
+  </body>
+</html>
